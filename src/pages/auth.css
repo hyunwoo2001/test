@@ -1,0 +1,21 @@
+.auth{min-height:100vh;background:radial-gradient(ellipse at top,#e1edff,transparent 66%),#f6f9ff;padding-bottom:36px}
+.auth a{color:#2056cc;text-decoration:none;font-weight:600}
+.auth a:hover{text-decoration:underline}
+.auth main{width:min(440px,92%);margin:clamp(22px,6vh,65px) auto 0;border-radius:24px;padding:clamp(22px,5vw,38px);box-shadow:0 15px 50px #21479e0d;background:white;border:1px solid #dae5f7}
+.authicon{display:grid;place-items:center;color:#2460ed;background:#edf4ff;width:54px;height:54px;border-radius:17px}
+.auth h1{margin:16px 0 4px}
+.auth p{color:#65738a;font-size:14px;overflow-wrap:anywhere}
+.auth form{display:grid;gap:15px;margin-top:24px;grid-template-columns:minmax(0,1fr)}
+.auth label{font-size:14px;font-weight:600}
+.auth input{display:block;width:100%;background:#fcfdff;font-family:inherit;font-size:16px;color:#172442;border:1px solid #d4ddec;border-radius:10px;height:47px;padding:0 13px;margin-top:6px}
+.auth input:focus{outline:3px solid #e4efff;border-color:#3372ee}
+.pass{position:relative}
+.pass input{padding-right:48px}
+.pass button{position:absolute;right:1px;top:3px;background:none;border:none;box-shadow:none}
+.auth .primary,.resend{justify-content:center;height:48px;font-size:15px}
+.auth .primary{background:#235de9;color:white;border:none;margin-top:4px}
+.auth .primary:hover{background:#174ac5}
+.auth .links,.auth .hint{display:flex;justify-content:center;gap:22px;font-size:14px;margin-top:22px}
+.auth .hint{justify-content:space-between;font-size:13px;gap:6px;margin:0}
+.auth section,.auth [role]{padding:13px;background:#eff6ff;color:#174aa8;border-radius:10px;font-size:14px;overflow-wrap:anywhere}
+.auth [role=alert]{color:#ac3027;background:#fff1ed}

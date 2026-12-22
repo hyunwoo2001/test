@@ -1,0 +1,235 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.create-page {
+  min-height: 100vh;
+  background: #eff6ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.create-card {
+  width: 100%;
+  max-width: 480px;
+  background: #ffffff;
+  border: 1px solid #dbe3ed;
+  border-radius: 24px;
+  padding: 38px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+}
+
+.create-icon {
+  width: 54px;
+  height: 54px;
+  background: #eff6ff;
+  border-radius: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+  font-size: 27px;
+}
+
+.create-card h1 {
+  font-size: 28px;
+  color: #172554;
+  margin: 0 0 8px;
+}
+
+.subtitle {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 28px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d1d5db;
+  border-radius: 11px;
+  font-size: 14px;
+  outline: none;
+  background: #ffffff;
+  font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+/* 이미지 선택 영역 */
+.image-upload {
+  min-height: 130px;
+  border: 1px dashed #cbd5e1;
+  border-radius: 11px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #64748b;
+  cursor: pointer;
+  font-size: 13px;
+  padding: 15px;
+}
+
+.image-upload:hover {
+  background: #f8faff;
+  border-color: #2563eb;
+}
+
+.upload-icon {
+  font-size: 30px;
+  color: #2563eb;
+}
+
+.upload-info {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+/* 이미지 미리보기 목록 */
+.image-preview-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 18px;
+}
+
+/* 이미지 개별 영역 */
+.image-preview-item {
+  width: calc(50% - 8px);
+  min-width: 0;
+  position: relative;
+  padding: 7px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+/* 미리보기 이미지 */
+.image-preview-item img {
+  display: block;
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* 대표 이미지 표시 */
+.main-image-label {
+  position: absolute;
+  top: 13px;
+  left: 13px;
+  background: #2563eb;
+  color: white;
+  padding: 5px 8px;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* 이미지 정렬 버튼 */
+.image-controls {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  margin-top: 9px;
+}
+
+.image-controls button {
+  flex: 1;
+  padding: 7px 5px;
+  border: 1px solid #dbe3ed;
+  border-radius: 6px;
+  background: #f8fafc;
+  color: #475569;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.image-controls button:hover:not(:disabled) {
+  background: #eff6ff;
+  border-color: #2563eb;
+  color: #2563eb;
+}
+
+.image-controls button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+/* 물품 등록 버튼 */
+.submit-button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 8px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 11px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.submit-button:hover {
+  background: #1d4ed8;
+}
+
+/* 취소 버튼 */
+.cancel-button {
+  display: block;
+  margin: 16px auto 0;
+  border: none;
+  background: transparent;
+  color: #1e40af;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.cancel-button:hover {
+  color: #1d4ed8;
+}
+
+/* 모바일 화면 */
+@media (max-width: 500px) {
+  .create-card {
+    padding: 25px 20px;
+  }
+
+  .image-preview-item {
+    width: calc(50% - 8px);
+  }
+
+  .image-preview-item img {
+    height: 110px;
+  }
+}

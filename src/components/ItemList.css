@@ -1,0 +1,28 @@
+
+.item-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  width: 100%;
+}
+
+.empty-list {
+  width: 100%;
+  padding: 60px 0;
+  text-align: center;
+  color: #9ca3af;
+  background: #f9fafb;
+  border-radius: 12px;
+}
+
+@media (max-width: 900px) {
+  .item-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .item-list {
+    grid-template-columns: 1fr;
+  }
+}

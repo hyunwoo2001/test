@@ -1,0 +1,63 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f5f8fd;color:#172442;font:15px/1.5 "Segoe UI","Malgun Gothic",sans-serif;letter-spacing:-.035em;word-break:keep-all}
+header{background:white;border-bottom:1px solid #e3e9f4}
+nav,main{width:min(960px,92%);margin:auto}
+nav,.heading,button,nav span,.label,.top,.top span,li,.symbol,.state,footer{display:flex;align-items:center;gap:8px}
+nav{height:72px;font-size:24px;font-weight:750;letter-spacing:-1px}
+nav span,.top span,footer{font-size:13px;color:#5d6c86;font-weight:500;letter-spacing:-.02em}
+nav span,.state,details{margin-left:auto}
+.heading,.top{justify-content:space-between}
+.heading{margin:38px 0 20px}
+h1,h2,h3,p,ul{margin:0;padding:0}
+h1{font-size:28px}
+button{background:white;border:1px solid #d7e0ef;border-radius:10px;padding:10px 15px;color:#294369;font:inherit;font-size:14px;font-weight:600;cursor:pointer;box-shadow:0 2px 3px #17365d06}
+button:hover{background:#edf4ff;color:#184fd4}
+button:disabled{opacity:.65;cursor:wait}
+.banner{position:relative;isolation:isolate;overflow:hidden;border-radius:20px;background:linear-gradient(110deg,#163ec6,#2262ef 58%,#347bff);color:white}
+.banner:before{content:"";position:absolute;inset:0;background:radial-gradient(#ffffff45 1px,transparent 1px) 0 0/17px 17px;mask-image:linear-gradient(90deg,transparent 45%,black);z-index:-1}
+.art{position:absolute;width:36%;right:1%;top:50%;transform:translateY(-50%);z-index:-1}
+.copy{padding:35px 0 38px 4%;width:65%}
+.label{font-size:13px;font-weight:bold;width:fit-content;background:#07298759;border:1px solid #ffffff35;padding:4px 12px;border-radius:30px}
+i{background:#ffd290;border-radius:50%;width:8px;height:8px}
+.ok i{background:#58f5bc;box-shadow:0 0 0 3px #50ffca22}
+.loading i{background:white}
+h2{font-size:clamp(22px,3vw,31px);letter-spacing:-.055em;margin:12px 0 6px}
+p{color:#edf5ff}
+.details{background:white;border:1px solid #e0e7f2;margin-top:24px;border-radius:18px;box-shadow:0 6px 20px #213f6805}
+.top{padding:20px 28px;border-bottom:1px solid #e6ecf4}
+h3{font-size:18px}
+ul{padding:0 28px}
+li{gap:16px;padding:18px 0}
+li+li{border-top:1px solid #edf0f6}
+.symbol{justify-content:center;flex:none;color:#2865e6;background:#edf4ff;width:44px;height:44px;border-radius:13px}
+strong{font-size:16px}
+small{display:block;margin-top:3px;color:#62708a;font-size:13px;letter-spacing:-.015em}
+.state{border-radius:20px;color:#546887;background:#edf1f6;padding:5px 11px;white-space:nowrap;font-size:13px;font-weight:600;gap:5px}
+.good{color:#057558;background:#e6faf2}
+.bad{color:#99420b;background:#fff2df}
+footer{margin:16px 6px 42px;align-items:baseline;flex-wrap:wrap}
+footer svg{align-self:flex-start;margin-top:2px}
+summary{cursor:pointer;text-align:right;color:#285acc}
+pre{background:#142443;color:white;padding:18px;border-radius:12px;letter-spacing:0}
+.spin{animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:680px){
+nav{height:60px;font-size:21px}
+.heading{margin:24px 0 14px}
+h1{font-size:23px}button{padding:8px 12px}
+.copy{padding:22px;width:100%}
+.art{width:115px;right:2%;top:31px}
+h2{margin-top:19px;line-height:1.4}
+p{font-size:14px}
+.top{padding:16px;flex-wrap:wrap}
+h3{font-size:16px}
+.top span,nav span{font-size:12px}
+ul{padding:0 15px}
+li{gap:10px}
+.symbol{width:33px;height:36px;border-radius:10px}
+.symbol svg{width:18px}
+strong{font-size:14px}
+small{font-size:12px}
+.state{font-size:12px;padding:4px 7px;gap:3px}
+.details{margin-top:16px}
+}
