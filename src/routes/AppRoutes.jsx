@@ -6,6 +6,7 @@ import HealthPage from "../pages/HealthPage";
 import ItemCreatePage from "../pages/ItemCreatePage";
 import ItemsPage from "../pages/ItemsPage";
 import ItemDetailPage from "../pages/ItemDetailPage";
+import MyItemsPage from "../pages/MyItemsPage";
 
 function AppRoutes() {
   return (
@@ -22,11 +23,17 @@ function AppRoutes() {
       {/* 물품 목록 */}
       <Route path="/items" element={<ItemsPage />} />
 
-      {/* 물품 상세 */}
-      <Route path="/items/:id" element={<ItemDetailPage />} />
+      {/* 내 물품 목록 */}
+      <Route path="/items/my" element={<MyItemsPage />} />
 
       {/* 물품 등록 */}
       <Route path="/items/new" element={<ItemCreatePage />} />
+
+      {/* 물품 상세 */}
+      <Route path="/items/:id" element={<ItemDetailPage />} />
+
+      {/* 물품 수정 */}
+      {/* 수정 페이지 구현 후 연결 */}
 
       <Route path="*" element={<Navigate to="/login" replace />} />
     </Routes>

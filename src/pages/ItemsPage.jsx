@@ -2,6 +2,7 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import ItemList from "../components/ItemList";
+import items from "../data/items";
 import "./ItemsPage.css";
 
 function ItemsPage() {
@@ -9,39 +10,6 @@ function ItemsPage() {
 
   const [search, setSearch] = useState("");
   const [category, setCategory] = useState("전체");
-
-  const items = [
-    {
-      id: 1,
-      name: "전동 드릴",
-      category: "공구",
-      description: "전동 드릴입니다."
-    },
-    {
-      id: 2,
-      name: "캠핑 의자",
-      category: "캠핑",
-      description: "캠핑 의자입니다."
-    },
-    {
-      id: 3,
-      name: "빔프로젝터",
-      category: "전자기기",
-      description: "영상 감상용 프로젝터입니다."
-    },
-    {
-      id: 4,
-      name: "농구공",
-      category: "스포츠",
-      description: "농구공입니다."
-    },
-    {
-      id: 5,
-      name: "카메라",
-      category: "전자기기",
-      description: "사진 촬영용 카메라입니다."
-    }
-  ];
 
   const filteredItems = items.filter((item) => {
     const keyword = search.toLowerCase();
@@ -65,12 +33,23 @@ function ItemsPage() {
           <p>다양한 물품을 확인하고 대여해 보세요.</p>
         </div>
 
-        <button
-          className="item-create-button"
-          onClick={() => navigate("/items/new")}
-        >
-          + 물품 등록
-        </button>
+        <div className="items-header-actions">
+          <button
+            type="button"
+            className="my-items-button"
+            onClick={() => navigate("/items/my")}
+          >
+            내 물품 목록
+          </button>
+
+          <button
+            type="button"
+            className="item-create-button"
+            onClick={() => navigate("/items/new")}
+          >
+            + 물품 등록
+          </button>
+        </div>
       </div>
 
       <div className="item-search">
